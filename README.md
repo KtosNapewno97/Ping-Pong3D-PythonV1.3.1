@@ -1,6 +1,6 @@
 # Ping-Pong3D-PythonV1.3.1
 
-![image](screenshot/screenshot.png)
+![image](screenshot.png)
 
 
 A 3D table tennis game developed in Python using **Ursina** and **Panda3D**.  
