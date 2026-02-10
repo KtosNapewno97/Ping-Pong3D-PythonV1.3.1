@@ -35,3 +35,12 @@ This project emphasizes **fun and playability over strict realism**:
 - **Move Paddle**: Move your mouse left/right/up/down to control the paddle in real-time.  
 - **Start/Reset Game**: Press the spacebar (optional, if implemented).  
 - **Multiplayer**: Each player can control their paddle with a separate mouse or shared mouse input.
+
+- ## License
+
+This project has **no open-source license**.
+
+All rights are reserved by the author.
+You may download and run the provided binaries, but the source code is private
+and may not be copied, modified, or redistributed without permission.
+
